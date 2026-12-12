@@ -68,10 +68,10 @@ On  peux laisser de côté **Insomnie**, **Volonté du survivant**, **Vengeance 
 
 | Équipe | Patronnages | Familier actif |
 | :- | :- | :- |
-| **Adam — Yasmine — Iris — Dorian — Jet** | Adam : Caïn; Yasmine : Fenris; Iris : Albus; Dorian : Merlin; Jet : Oliver | **Vex** |
-| **Corvus — Céleste — Byrna — Heidi — Aidan** | Corvus : Oliver; Céleste : Axel; Byrna : Merlin; Heidi : Caïn; Aidan : Khorus | **Albus** |
-| **Galaad — Lyria — Tristan — Keira — Guus** | Galaad : Oliver; Lyria : Biscuit; Tristan : Fenris; Keira : Vex; Guus : Khorus | **Albus** |
-| **Arachné — Amira — Orion — Augustus — Théa** | Arachné : Albus; Amira : Oliver; Orion : Merlin; Augustus : Biscuit; Théa : Axel | **Merlin** |
+| **Adam - Yasmine - Iris - Dorian - Jet** | Adam : Caïn; Yasmine : Fenris; Iris : Albus; Dorian : Merlin; Jet : Oliver | **Vex** |
+| **Corvus - Céleste - Byrna - Heidi - Aidan** | Corvus : Oliver; Céleste : Axel; Byrna : Merlin; Heidi : Caïn; Aidan : Khorus | **Albus** |
+| **Galaad - Lyria - Tristan - Keira - Guus** | Galaad : Oliver; Lyria : Biscuit; Tristan : Fenris; Keira : Vex; Guus : Khorus | **Albus** |
+| **Arachné - Amira - Orion - Augustus - Théa** | Arachné : Albus; Amira : Oliver; Orion : Merlin; Augustus : Biscuit; Théa : Axel | **Merlin** |
 
 La **team Adam** est la deuxième équipe à essayer : une composition avec Adam, Yasmine, Iris, Dorian et Jet a atteint environ **170 M contre Osh niveau 150**.<br>[🔗*Composition et résultat rapporté*](https://herowars-olympus.com/top-5-best-osh-teams/)
 
