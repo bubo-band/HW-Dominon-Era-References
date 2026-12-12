@@ -54,7 +54,7 @@ On  peux laisser de côté **Insomnie**, **Volonté du survivant**, **Vengeance 
 </thead>
 <tbody>
 <tr><td>Isaac</td><td>Oliver</td></tr>
-<tr><td>Jhu</td><td>Vex — Fenris est une autre option</td></tr>
+<tr><td>Jhu</td><td>Vex - Fenris est une autre option</td></tr>
 <tr><td>Sébastien</td><td>Albus</td></tr>
 <tr><td>Nébula</td><td>Caïn</td></tr>
 <tr><td>Martha</td><td><strong>Aucun au départ</strong> ; Axel si son armure est faible (survie aux météores)</td></tr>
