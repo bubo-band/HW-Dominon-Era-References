@@ -22,7 +22,7 @@
 
 ### Pour les cinq attaques contre Osh niveau 150
 > **On ferait l’équipe Isaac en premier, pour laquelle on achèterait certains buffs avant les quatre attaques suivantes**. Les prix en emblèmes changent chaque semaine ; voici donc l’ordre d’utilité.<br>[🔗*Liste des buffs Osh*](https://hwdaily.win/fr/osh/buffs)
-#### **Avant l’équipe Isaac + Jhu ou Lara Croft**, prioriser ces buffs :
+#### **Avant l’attaque de l'équipe d'Isaac + Jhu ou Lara Croft**, prioriser ces buffs :
 1. **Bouclier astral** — aide à survivre aux premières sphères.
 2. **Élus des étoiles** — soigne l’équipe après la pluie de météorites.
 3. **Boost d’énergie des sphères** — utile à l’équipe, Isaac compris.
@@ -34,7 +34,7 @@ Osh fait attaquer les héros par ses sphères ; celles qui ne sont pas détruite
 
 Pour les buffs en or, prendre **Frénésie des météorites** et **Départ canon** <u>avant l’attaque</u>. Le départ canon peut aider Martha à lancer son ultime plus tôt; le guide le juge particulièrement utile au niveau 160, donc à 150 surtout surveiller si elle en a besoin pour tenir. **Suppresseur de trous de ver** est secondaire.
 
-#### **Après l’attaque Isaac**, attendre d’avoir terminé cette première équipe avant d’acheter :
+#### **Après l’attaque de l'équipe d'Isaac**, achter :
 - **Convertisseur de soins**
 - **Affaiblisseur de sphères de défense**
 - **Destructeur de sphères de défense**
@@ -42,8 +42,6 @@ Pour les buffs en or, prendre **Frénésie des météorites** et **Départ canon
 Le convertisseur et les buffs liés aux sphères peuvent gêner une équipe Isaac bien réglée, qui a besoin que les sphères chargent ses ultimes. Après son attaque, le convertisseur peut aider les autres équipes à survivre ou à endommager les sphères.<br>[🔗*Détails et précautions sur ces buffs*](https://hwdaily.win/fr/osh/buffs)
 
 On  peux laisser de côté **Insomnie**, **Volonté du survivant**, **Vengeance du rêveur**, **Vigilance des mages** et **Énergie du cauchemar** pour l’instant : ils servent surtout quand une équipe se retrouve régulièrement aux prises avec des cauchemars, notamment une équipe Jhu solo. Pour la rotation actuelle, on investirait les emblèmes dans les buffs généraux ci-dessus.
-
-
 
 ## ÉQUIPES
  Pour la première équipe, les patronnages sont passifs : un familier choisi pour être patronné n’a pas besoin d’être le familier actif.<br>[🔗Règles officielles des familiers](https://support-hwde.nexters.com/hc/en-us/articles/5742581923474-All-About-Pets)
