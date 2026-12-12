@@ -6,8 +6,8 @@
 
 - **Équipe secondaire / option Adam (Osh 150)** : des variantes centrées sur **Adam** ou des duos **Orion / Dorian** permettent d'ajouter des millions de dégâts supplémentaires en deuxième ou troisième attaque.<br>🔗\[[1](https://herowars-olympus.com/top-5-best-osh-teams/), [2](https://hwdaily.win/osh/teams)\]
 
-## BUFFS - Conseils clés pour le niveau 150
-
+## BUFFS
+### Conseils clés pour le niveau 150
 - **Buffs prioritaires** : acheter les buffs de **Frénésie de météorites** et de **Départ Canon** (*Meteors of Haste* et *Jumpstart*), puis adapter les achats défensifs selon la survie de l’équipe.<br>🔗\[[1](https://www.youtube.com/watch?v=7hqucVxAcGM&t=400),&nbsp;[2](https://www.herowarscentral.com/post/best-teams-vs-160-osh-for-2026)\]
 
 - **Gestion des sphères** : détruir les sphères assez vite pour éviter qu'elles ne buffent le boss ou n'endorment les héros, sans trop brider la charge d'énergie d'Isaac.<br>🔗\[[1](https://www.scribd.com/document/826814018/OSH-team),&nbsp;[2](https://hero-wars.fandom.com/wiki/Guild/Asgard/Guild_Raid/Osh_the_Eternal_Keeper),&nbsp;[3](https://www.youtube.com/watch?v=2cfMBvnP2pg)\]
