@@ -34,7 +34,7 @@ Osh fait attaquer les héros par ses sphères ; celles qui ne sont pas détruite
 
 Pour les buffs en or, prendre **Frénésie des météorites** et **Départ canon** <u>avant l’attaque</u>. Le départ canon peut aider Martha à lancer son ultime plus tôt; le guide le juge particulièrement utile au niveau 160, donc à 150 surtout surveiller si elle en a besoin pour tenir. **Suppresseur de trous de ver** est secondaire.
 
-#### **Après l’attaque de l'équipe d'Isaac**, achter :
+#### **Après l’attaque par l'équipe d'Isaac**, acheter :
 - **Convertisseur de soins**
 - **Affaiblisseur de sphères de défense**
 - **Destructeur de sphères de défense**
